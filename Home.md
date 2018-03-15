@@ -1,4 +1,4 @@
-![Stats & Tabs](https://github.com/FryJelly/Hahmogeneraattori/blob/master/Docs/tabs.PNG)# Hahmogeneraattorin suunnnitelma
+# Hahmogeneraattorin suunnnitelma
 
 ## Tekijät
 * Jerry Blåfield
@@ -23,3 +23,5 @@ Sovellus on enimmäkseen Pathfinderin pelaajille suunnattu, mutta Gm:kin voi kä
 ## Mocks
 
 ![Frontpage](https://github.com/FryJelly/Hahmogeneraattori/blob/master/Docs/frontpage.PNG)
+
+![Stats & Tabs](https://github.com/FryJelly/Hahmogeneraattori/blob/master/Docs/tabs.PNG)
