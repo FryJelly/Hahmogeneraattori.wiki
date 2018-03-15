@@ -10,15 +10,31 @@ Sovelluksen tarkoituksena olisi auttaa pelaajia (ja mahdollisesti GM:iä) luomaa
 ## Kenelle sovellus on suunnattu, kohdeyleisö
 Sovellus on enimmäkseen Pathfinderin pelaajille suunnattu, mutta Gm:kin voi käyttää sovellusta NPC-hahmojen luonnissa.
 
+
+
 ## Käyttöympäristö ja käytetyt teknologiat
+
+WPF ja XAML
 
 ## Lista toteutettavista toiminnoista (käyttäjän näkökulmasta), tästä kannattaa pirtää UML:n Käyttötapaus-kaavio
 
+* Käyttäjä voi luoda Pathfinder hahmon
+* Käyttäjä voi rollata hahmolleen statsit
+* Käyttäjä voi valita hahmolle rodun, classin, featit, jne.
+* Käyttäjä voi tallentaa hahmonsa tietokantaan
+* Käyttäjälle kerrotaan hahmonsa tiedoista lisää
+
 ## Käsitemalli, sovelluksen keskeisemmit käsitteet ja niiden väliset suhteet; tästä jalostetaan sitten luokkamalli sovelluksesta, mitä luokkia sovelluksessa on ja niiden tärkeimmät tehtävät ja ominaisuudet sekä luokkien väliset suhteet UML:tä käyttäen. Suunnitelmassa alustava ajatus, loppuraportissa lopullinen rakenne ja perustelut muutoksille PS Muista kertoa ajatuksista, pelkkä kaaviokuvio ei ole riittävä.
+
+
 
 ## Työnjako, kuinka työnjako aiotaan hoitaa eli vastuut eri tehtäville
 
+
+
 ## Työaikasuunnitelma (mitä aiotaan tehdään ja minä päivänä/viikkona, suunnitellut resurssit), kerää toteuma päivittäin/viikottain, esitä suunnitelmassa muutama tuleva viikko. Pohdi kuitenkin kokonaisuutta.
+
+
 
 ## Mocks
 
