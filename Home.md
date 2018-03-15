@@ -1,4 +1,4 @@
-# Hahmogeneraattorin suunnnitelma
+![Stats & Tabs](https://github.com/FryJelly/Hahmogeneraattori/blob/master/Docs/tabs.PNG)# Hahmogeneraattorin suunnnitelma
 
 ## Tekijät
 * Jerry Blåfield
