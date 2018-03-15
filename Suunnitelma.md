@@ -1,6 +1,8 @@
 # Hahmogeneraattorin suunnnitelma
 
 ## Tekijät
+* Jerry Blåfield
+* Marko Sydänmaa
 
 ## Sovelluksen yleiskuvaus
 
