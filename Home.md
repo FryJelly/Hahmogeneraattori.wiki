@@ -24,7 +24,7 @@ WPF ja XAML
 * Käyttäjä voi tallentaa hahmonsa tietokantaan
 * Käyttäjälle kerrotaan hahmonsa tiedoista lisää
 
-
+![Käyttötapauskaavio](https://github.com/FryJelly/Hahmogeneraattori/blob/master/Docs/frontpage.PNG)
 
 ## Käsitemalli, sovelluksen keskeisemmit käsitteet ja niiden väliset suhteet; tästä jalostetaan sitten luokkamalli sovelluksesta, mitä luokkia sovelluksessa on ja niiden tärkeimmät tehtävät ja ominaisuudet sekä luokkien väliset suhteet UML:tä käyttäen. Suunnitelmassa alustava ajatus, loppuraportissa lopullinen rakenne ja perustelut muutoksille PS Muista kertoa ajatuksista, pelkkä kaaviokuvio ei ole riittävä.
 
