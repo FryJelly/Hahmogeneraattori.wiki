@@ -32,11 +32,17 @@ WPF ja XAML
 
 ## Työnjako, kuinka työnjako aiotaan hoitaa eli vastuut eri tehtäville
 
-
+Vastuita ei ole jaettu, työnjako sovitaan tekohetkellä.
 
 ## Työaikasuunnitelma (mitä aiotaan tehdään ja minä päivänä/viikkona, suunnitellut resurssit), kerää toteuma päivittäin/viikottain, esitä suunnitelmassa muutama tuleva viikko. Pohdi kuitenkin kokonaisuutta.
 
+26.3-1.4 Suunnitelma valmiiksi
 
+2.4-8.4 Ohjelmoinnin aloitus
+
+9.4-15.4 Ohjelmointi jatkuu / Tietokannan tekeminen
+
+16.4-22.4 Ohjelman viimeistelyä
 
 ## Mocks
 
