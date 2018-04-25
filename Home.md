@@ -44,6 +44,8 @@ Vastuita ei ole jaettu, työnjako sovitaan tekohetkellä.
 
 16.4-22.4 Ohjelman viimeistelyä
 
+23.4-25.4 Viimeiset viimeistelyt, työn esittely ja palautus
+
 ## Mocks
 
 ![Frontpage](https://github.com/FryJelly/Hahmogeneraattori/blob/master/Docs/frontpage.PNG)
